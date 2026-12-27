@@ -339,7 +339,7 @@
       <div class="atlas-layout">
         <aside class="atlas-sidebar card">
           <div class="sidebar-search-wrap">
-            <input type="search" id="atlas-search" placeholder="Search 18 chapters, equations, topics..." autocomplete="off" />
+            <input type="search" id="atlas-search" data-i18n-placeholder="searchAtlas" placeholder="Search 18 chapters, equations, topics..." autocomplete="off" />
             <div class="search-meta mono" id="atlas-count">18 / 18 chapters</div>
           </div>
           <div class="chapter-list" id="chapter-list"></div>
@@ -353,8 +353,8 @@
             </div>
             <div class="reader-nav-btns">
               <button class="action-btn small" id="btn-toggle-dag" data-i18n="btnToggleDag">Curriculum Map</button>
-              <button class="action-btn small" id="btn-prev-ch">&larr; Prev</button>
-              <button class="action-btn small primary" id="btn-next-ch">Next &rarr;</button>
+              <button class="action-btn small" id="btn-prev-ch" data-i18n="btnPrevCh">&larr; Prev</button>
+              <button class="action-btn small primary" id="btn-next-ch" data-i18n="btnNextCh">Next &rarr;</button>
             </div>
           </div>
 
@@ -365,8 +365,8 @@
           <div class="markdown-body" id="chapter-content"></div>
 
           <div class="reader-footer">
-            <button class="action-btn" id="btn-prev-ch-bottom">&larr; Previous Chapter</button>
-            <button class="action-btn primary" id="btn-next-ch-bottom">Next Chapter &rarr;</button>
+            <button class="action-btn" id="btn-prev-ch-bottom" data-i18n="btnPrevFull">&larr; Previous Chapter</button>
+            <button class="action-btn primary" id="btn-next-ch-bottom" data-i18n="btnNextFull">Next Chapter &rarr;</button>
           </div>
         </article>
       </div>
@@ -384,17 +384,17 @@
           </div>
           <div class="calc-grid">
             <div class="calc-box">
-              <label for="calc-keff">Multiplication Factor k_eff</label>
+              <label for="calc-keff" data-i18n="calcKeff">Multiplication Factor k_eff</label>
               <input type="number" id="calc-keff" value="1.00325" step="0.0005" min="0.1" max="2.0" />
               <div class="calc-out mono" id="calc-keff-out">ρ = +323.9 pcm | +0.498 $</div>
             </div>
             <div class="calc-box">
-              <label for="calc-thalf">Half-Life T₁/₂ (hours)</label>
+              <label for="calc-thalf" data-i18n="calcThalf">Half-Life T₁/₂ (hours)</label>
               <input type="number" id="calc-thalf" value="6.57" step="0.1" min="0.0001" />
               <div class="calc-out mono" id="calc-thalf-out">λ = 2.931e-5 s⁻¹ | τ = 9.48 h</div>
             </div>
             <div class="calc-box">
-              <label for="calc-temp">Moderator Temperature T (K)</label>
+              <label for="calc-temp" data-i18n="calcTemp">Moderator Temperature T (K)</label>
               <input type="number" id="calc-temp" value="580" step="5" min="20" max="2500" />
               <div class="calc-out mono" id="calc-temp-out">E_p = 0.0500 eV | v_p = 3092 m/s</div>
             </div>

@@ -68,6 +68,14 @@
       refCheatsheet: "Formula Cheatsheet",
       refGlossary: "Bilingual Glossary (EN / 中文)",
       refGallery: "Vector Figures (6)",
+      searchAtlas: "Search 18 chapters, equations, topics...",
+      btnPrevCh: "← Prev",
+      btnNextCh: "Next →",
+      btnPrevFull: "← Previous Chapter",
+      btnNextFull: "Next Chapter →",
+      calcKeff: "Multiplication Factor k_eff",
+      calcThalf: "Half-Life T₁/₂ (hours)",
+      calcTemp: "Moderator Temperature T (K)",
     },
     zh: {
       portalLink: "Zephyr-zzf27 主页",
@@ -127,10 +135,19 @@
       refCheatsheet: "核心公式速查",
       refGlossary: "中英双语术语表",
       refGallery: "矢量物理图集 (6)",
+      searchAtlas: "检索 18 章专论、方程与术语...",
+      btnPrevCh: "← 上一章",
+      btnNextCh: "下一章 →",
+      btnPrevFull: "← 上一章",
+      btnNextFull: "下一章 →",
+      calcKeff: "有效增殖因数 k_eff",
+      calcThalf: "半衰期 T₁/₂ (小时)",
+      calcTemp: "慢化剂温度 T (K)",
     },
   };
 
-  let currentLang = "en";
+  const _rpaUrlLang = new URLSearchParams(window.location.search).get("lang");
+  let currentLang = (_rpaUrlLang === "zh" || _rpaUrlLang === "en") ? _rpaUrlLang : (localStorage.getItem("rpa_lang") || "en");
   let currentTheme = document.documentElement.dataset.theme === "dark" ? "dark" : "light";
   let currentTab = "core";
 
@@ -1844,17 +1861,23 @@
   // --------------------------------------------------------------------------
   function applyI18n() {
     const dict = I18N[currentLang];
+    try { localStorage.setItem("rpa_lang", currentLang); } catch {}
     document.documentElement.dataset.lang = currentLang;
+    document.documentElement.lang = currentLang === "zh" ? "zh-CN" : "en";
     document.querySelectorAll("[data-i18n]").forEach((el) => {
       const key = el.dataset.i18n;
       if (dict[key]) el.textContent = dict[key];
+    });
+    document.querySelectorAll("[data-i18n-placeholder]").forEach((el) => {
+      const key = el.dataset.i18nPlaceholder;
+      if (dict[key]) el.setAttribute("placeholder", dict[key]);
     });
     document.getElementById("btn-lang").textContent = currentLang === "en" ? "中文" : "EN";
     const pauseBtn = document.getElementById("btn-pk-pause");
     pauseBtn.textContent = pkState.running ? dict.btnPause : dict.btnPaused;
     if (coreState.result) runCoreSolveAndRender();
     renderXenonLab();
-    renderChapterSidebar(document.getElementById("atlas-search").value);
+    selectChapter(activeChapterIdx, false);
   }
 
   function switchTab(tabId) {
@@ -1924,6 +1947,7 @@
     selectChapter(0, false);
     renderRefView();
     updateCalculators();
+    applyI18n();
 
     window.addEventListener("resize", () => {
       if (currentTab === "core") {
