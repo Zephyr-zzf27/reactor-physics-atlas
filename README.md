@@ -14,7 +14,7 @@
 
 ## Scope & Curriculum Position (Tier 02 of 05)
 
-**Reactor Physics Atlas** occupies **Tier 02** of a five-tier undergraduate/graduate computational curriculum in **Nuclear Engineering and Nuclear Technology** at **Harbin Engineering University (哈尔滨工程大学)**. It translates the applied mathematics foundations of **Tier 01 (`01 mathnote`)** into deterministic neutron transport, multigroup diffusion criticality, stiff point kinetics, and fission-product poisoning models, providing analytical benchmarks and core power distributions consumed downstream by **Tier 03 (`03 neutron-montecarlo-lab`)** and **Tier 04 (`04 pwr-thermohydraulics-sim`)**.
+**Reactor Physics Atlas** occupies **Tier 02** of a five-tier undergraduate/graduate computational curriculum in **Nuclear Engineering and Nuclear Technology** at **Harbin Engineering University (哈尔滨工程大学)**. It translates the applied mathematics foundations of **Tier 01 (`01 mathematical-physics-map`)** into deterministic neutron transport, multigroup diffusion criticality, stiff point kinetics, and fission-product poisoning models, providing analytical benchmarks and core power distributions consumed downstream by **Tier 03 (`03 neutron-montecarlo-lab`)** and **Tier 04 (`04 pwr-thermohydraulics-sim`)**.
 
 ### Primary Textbook Grounding
 
@@ -36,7 +36,7 @@ All derivations, cross-section conventions, delayed-neutron constants, and worke
 
 Shared physical constants, AME2020 binding-energy data, Bethe–Weizsäcker SEMF routines, and Keepin (1965) 6-group delayed-neutron tables reside in [`solvers/nuclear_data.py`](solvers/nuclear_data.py). Each of the five numerical solver modules maps as follows:
 
-| Solver Module | Governing Equations & Numerical Method | Primary Textbook Chapters | Upstream Prerequisites (`01 mathnote`) | Downstream Consumers |
+| Solver Module | Governing Equations & Numerical Method | Primary Textbook Chapters | Upstream Prerequisites (`01 mathematical-physics-map`) | Downstream Consumers |
 | :--- | :--- | :--- | :--- | :--- |
 | [`bateman.py`](solvers/bateman.py) | $\frac{d\mathbf{N}}{dt} = \mathbf{A}\mathbf{N}$, $\mathbf{N}(t) = e^{\mathbf{A}t}\mathbf{N}_0$ (`scipy.linalg.expm` + analytical 2/3-nuclide & secular/transient equilibrium) | 谢仲生 第1、7章 · Lamarsh Ch. 2 · Duderstadt Ch. 2, 15 · Stacey Ch. 1, 6 | Linear ODE systems, matrix exponential, Jordan degenerate eigenvalues | Decay-heat source terms (`04 pwr-thermohydraulics-sim`), depletion cross-checks |
 | [`buckling.py`](solvers/buckling.py) | $\nabla^2\phi + B_m^2\phi = 0$, $B_g^2 = B_m^2$; $D_c B_c \tan(B_c a) = D_r \kappa_r \coth(\kappa_r T)$ (Bessel $J_0$, `brentq` root-finding) | 谢仲生 第3、4、5章 · Lamarsh Ch. 5–6 · Duderstadt Ch. 5–6 · Stacey Ch. 3 | Helmholtz / Sturm–Liouville eigenfunctions, Bessel $J_0$, transcendental roots | Criticality & reflector-savings benchmarks (`03 neutron-montecarlo-lab`) |

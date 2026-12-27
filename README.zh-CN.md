@@ -14,7 +14,7 @@
 
 ## 学科定位与教材溯源（Tier 02 / 05）
 
-**Reactor Physics Atlas（核反应堆物理图谱）** 位于哈尔滨工程大学核工程与核技术专业（2025 级）五层开源计算课程体系的 **第 02 层（Tier 02）**。本库承接上游 **Tier 01（`01 mathnote`）** 的常微分方程、特征值边值问题与数值线性代数基础，建立确定论中子扩散临界、刚性点堆动力学与裂变产物中毒的完整理论及数值实现，并向下游 **Tier 03（`03 neutron-montecarlo-lab`）** 提供 $k_{\text{eff}}$ 与通量分布基准，向 **Tier 04（`04 pwr-thermohydraulics-sim`）** 提供径向/轴向功率峰因子 $F_q, F_{\Delta H}$、多普勒反馈及瞬态功率边界条件。
+**Reactor Physics Atlas（核反应堆物理图谱）** 位于哈尔滨工程大学核工程与核技术专业（2025 级）五层开源计算课程体系的 **第 02 层（Tier 02）**。本库承接上游 **Tier 01（`01 mathematical-physics-map`）** 的常微分方程、特征值边值问题与数值线性代数基础，建立确定论中子扩散临界、刚性点堆动力学与裂变产物中毒的完整理论及数值实现，并向下游 **Tier 03（`03 neutron-montecarlo-lab`）** 提供 $k_{\text{eff}}$ 与通量分布基准，向 **Tier 04（`04 pwr-thermohydraulics-sim`）** 提供径向/轴向功率峰因子 $F_q, F_{\Delta H}$、多普勒反馈及瞬态功率边界条件。
 
 ### 核心对标教材
 
@@ -36,7 +36,7 @@
 
 基础物理常数、AME2020 比结合能实验数据、Bethe–Weizsäcker 液滴公式及 Keepin（1965）六组缓发中子数据统一定义于 [`solvers/nuclear_data.py`](solvers/nuclear_data.py)。五个数值求解器模块的控制方程与上下游依赖如下：
 
-| 求解器模块 | 控制方程与数值算法 | 对应教材章节 | 上游数学先修（`01 mathnote`） | 下游依赖仓库 |
+| 求解器模块 | 控制方程与数值算法 | 对应教材章节 | 上游数学先修（`01 mathematical-physics-map`） | 下游依赖仓库 |
 | :--- | :--- | :--- | :--- | :--- |
 | [`bateman.py`](solvers/bateman.py) | $\frac{d\mathbf{N}}{dt} = \mathbf{A}\mathbf{N}$，$\mathbf{N}(t) = e^{\mathbf{A}t}\mathbf{N}_0$（`scipy.linalg.expm` 矩阵指数 + 2/3 核素解析解与长期/暂时平衡分析） | 谢仲生 第1、7章 · Lamarsh Ch. 2 · Duderstadt Ch. 2, 15 · Stacey Ch. 1, 6 | 线性常微分方程组、矩阵指数、重根退化 Jordan 结构 | 衰变热源项（`04 pwr-thermohydraulics-sim`）、燃耗核素检验 |
 | [`buckling.py`](solvers/buckling.py) | $\nabla^2\phi + B_m^2\phi = 0$，$B_g^2 = B_m^2$；$D_c B_c \tan(B_c a) = D_r \kappa_r \coth(\kappa_r T)$（贝塞尔函数 $J_0$、`brentq` 超越方程求根） | 谢仲生 第3、4、5章 · Lamarsh Ch. 5–6 · Duderstadt Ch. 5–6 · Stacey Ch. 3 | 亥姆霍兹方程、Sturm–Liouville 本征函数、贝塞尔函数与求根 | 临界几何与反射层节省基准（`03 neutron-montecarlo-lab`） |
