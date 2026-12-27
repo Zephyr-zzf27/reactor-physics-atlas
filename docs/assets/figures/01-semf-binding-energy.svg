@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" width="960" height="520" role="img" aria-label="Nuclear Binding Energy per Nucleon B(A, Z) / A">
+  <defs>
+    <linearGradient id="prussian-fill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#123B5D" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#123B5D" stop-opacity="0.01"/>
+    </linearGradient>
+    <linearGradient id="crimson-fill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#B91C1C" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#B91C1C" stop-opacity="0.05"/>
+    </linearGradient>
+    <marker id="arrow-prussian" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#123B5D"/>
+    </marker>
+    <marker id="arrow-pine" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1F6E5C"/>
+    </marker>
+    <marker id="arrow-terracotta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#9A3412"/>
+    </marker>
+    <marker id="arrow-crimson" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#B91C1C"/>
+    </marker>
+    <marker id="arrow-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#7D8590"/>
+    </marker>
+    <style>
+      .title { font-family: 'Newsreader', Georgia, 'Times New Roman', serif; font-size: 19px; font-weight: 600; fill: #16181D; letter-spacing: -0.01em; }
+      .subtitle { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 11.5px; fill: #4B5563; }
+      .panel-title { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 13px; font-weight: 650; fill: #16181D; }
+      .axis-label { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 11.5px; font-weight: 600; fill: #16181D; }
+      .tick { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; font-size: 10.5px; fill: #4B5563; }
+      .anno { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 11px; fill: #16181D; }
+      .anno-mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; font-size: 10.5px; fill: #16181D; }
+      .badge { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; font-size: 9.8px; font-weight: 600; letter-spacing: 0.03em; }
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="959" height="519" rx="6" fill="#FFFFFF" stroke="#E2DFD7" stroke-width="1"/>
+  <text x="28" y="33" class="title">Nuclear Binding Energy per Nucleon B(A, Z) / A</text>
+  <text x="28" y="51" class="subtitle">Bethe-Weizsaecker Semi-Empirical Mass Formula (SEMF) vs. Experimental AME2020 Nuclide Data</text>
+  <text x="932" y="31" text-anchor="end" class="badge" fill="#6B7280">REACTOR PHYSICS ATLAS · TIER 02</text>
+  <line x1="28" y1="60" x2="932" y2="60" stroke="#E2DFD7" stroke-width="1"/>
+
+  <rect x="78" y="82" width="845" height="368" fill="#FFFFFF"/>
+  <rect x="78" y="82" width="189.3" height="368" fill="#1F6E5C" opacity="0.045"/>
+  <rect x="267.3" y="82" width="655.7" height="368" fill="#9A3412" opacity="0.035"/>
+  <line x1="267.3" y1="82" x2="267.3" y2="450" stroke="#1F6E5C" stroke-dasharray="4 4" stroke-width="1.2" opacity="0.75"/>
+  <line x1="78.0" y1="82" x2="78.0" y2="450" stroke="#ECE9E2" stroke-width="0.9"/>
+  <line x1="78.0" y1="450" x2="78.0" y2="454" stroke="#1F2937" stroke-width="1"/>
+  <text x="78.0" y="468" text-anchor="middle" class="tick">0</text>
+  <line x1="162.5" y1="82" x2="162.5" y2="450" stroke="#ECE9E2" stroke-width="0.9"/>
+  <line x1="162.5" y1="450" x2="162.5" y2="454" stroke="#1F2937" stroke-width="1"/>
+  <text x="162.5" y="468" text-anchor="middle" class="tick">25</text>
+  <line x1="247.0" y1="82" x2="247.0" y2="450" stroke="#ECE9E2" stroke-width="0.9"/>
+  <line x1="247.0" y1="450" x2="247.0" y2="454" stroke="#1F2937" stroke-width="1"/>
+  <text x="247.0" y="468" text-anchor="middle" class="tick">50</text>
+  <line x1="331.5" y1="82" x2="331.5" y2="450" stroke="#ECE9E2" stroke-width="0.9"/>
+  <line x1="331.5" y1="450" x2="331.5" y2="454" stroke="#1F2937" stroke-width="1"/>
+  <text x="331.5" y="468" text-anchor="middle" class="tick">75</text>
+  <line x1="416.0" y1="82" x2="416.0" y2="450" stroke="#ECE9E2" stroke-width="0.9"/>
+  <line x1="416.0" y1="450" x2="416.0" y2="454" stroke="#1F2937" stroke-width="1"/>
+  <text x="416.0" y="468" text-anchor="middle" class="tick">100</text>
+  <line x1="500.5" y1="82" x2="500.5" y2="450" stroke="#ECE9E2" stroke-width="0.9"/>
+  <line x1="500.5" y1="450" x2="500.5" y2="454" stroke="#1F2937" stroke-width="1"/>
+  <text x="500.5" y="468" text-anchor="middle" class="tick">125</text>
+  <line x1="585.0" y1="82" x2="585.0" y2="450" stroke="#ECE9E2" stroke-width="0.9"/>
+  <line x1="585.0" y1="450" x2="585.0" y2="454" stroke="#1F2937" stroke-width="1"/>
+  <text x="585.0" y="468" text-anchor="middle" class="tick">150</text>
+  <line x1="669.5" y1="82" x2="669.5" y2="450" stroke="#ECE9E2" stroke-width="0.9"/>
+  <line x1="669.5" y1="450" x2="669.5" y2="454" stroke="#1F2937" stroke-width="1"/>
+  <text x="669.5" y="468" text-anchor="middle" class="tick">175</text>
+  <line x1="754.0" y1="82" x2="754.0" y2="450" stroke="#ECE9E2" stroke-width="0.9"/>
+  <line x1="754.0" y1="450" x2="754.0" y2="454" stroke="#1F2937" stroke-width="1"/>
+  <text x="754.0" y="468" text-anchor="middle" class="tick">200</text>
+  <line x1="838.5" y1="82" x2="838.5" y2="450" stroke="#ECE9E2" stroke-width="0.9"/>
+  <line x1="838.5" y1="450" x2="838.5" y2="454" stroke="#1F2937" stroke-width="1"/>
+  <text x="838.5" y="468" text-anchor="middle" class="tick">225</text>
+  <line x1="923.0" y1="82" x2="923.0" y2="450" stroke="#ECE9E2" stroke-width="0.9"/>
+  <line x1="923.0" y1="450" x2="923.0" y2="454" stroke="#1F2937" stroke-width="1"/>
+  <text x="923.0" y="468" text-anchor="middle" class="tick">250</text>
+  <line x1="78" y1="450.0" x2="923" y2="450.0" stroke="#ECE9E2" stroke-width="0.9"/>
+  <line x1="74" y1="450.0" x2="78" y2="450.0" stroke="#1F2937" stroke-width="1"/>
+  <text x="68" y="454.0" text-anchor="end" class="tick">0.0</text>
+  <line x1="78" y1="373.3" x2="923" y2="373.3" stroke="#ECE9E2" stroke-width="0.9"/>
+  <line x1="74" y1="373.3" x2="78" y2="373.3" stroke="#1F2937" stroke-width="1"/>
+  <text x="68" y="377.3" text-anchor="end" class="tick">2.0</text>
+  <line x1="78" y1="296.7" x2="923" y2="296.7" stroke="#ECE9E2" stroke-width="0.9"/>
+  <line x1="74" y1="296.7" x2="78" y2="296.7" stroke="#1F2937" stroke-width="1"/>
+  <text x="68" y="300.7" text-anchor="end" class="tick">4.0</text>
+  <line x1="78" y1="220.0" x2="923" y2="220.0" stroke="#ECE9E2" stroke-width="0.9"/>
+  <line x1="74" y1="220.0" x2="78" y2="220.0" stroke="#1F2937" stroke-width="1"/>
+  <text x="68" y="224.0" text-anchor="end" class="tick">6.0</text>
+  <line x1="78" y1="143.3" x2="923" y2="143.3" stroke="#ECE9E2" stroke-width="0.9"/>
+  <line x1="74" y1="143.3" x2="78" y2="143.3" stroke="#1F2937" stroke-width="1"/>
+  <text x="68" y="147.3" text-anchor="end" class="tick">8.0</text>
+  <line x1="78" y1="105.0" x2="923" y2="105.0" stroke="#ECE9E2" stroke-width="0.9"/>
+  <line x1="74" y1="105.0" x2="78" y2="105.0" stroke="#1F2937" stroke-width="1"/>
+  <text x="68" y="109.0" text-anchor="end" class="tick">9.0</text>
+  <polygon points="105.04,450.00 105.04,188.92 108.42,202.97 111.80,201.81 115.18,182.85 118.56,163.74 121.94,168.56 125.32,163.95 128.70,157.90 132.08,148.19 135.46,149.68 138.84,144.57 142.22,143.18 145.60,138.02 148.98,137.97 152.36,132.91 155.74,133.73 159.12,131.13 162.50,130.27 165.88,125.42 169.26,127.43 172.64,126.40 176.02,125.10 179.40,120.49 182.78,123.18 186.16,123.19 189.54,120.56 192.92,117.24 196.30,118.66 199.68,117.16 203.06,117.12 206.44,115.17 209.82,115.89 213.20,114.12 216.58,114.93 219.96,113.97 223.34,114.19 226.72,112.24 230.10,113.64 233.48,113.42 236.86,113.26 240.24,111.20 243.62,112.40 247.00,111.69 250.38,111.90 253.76,110.81 257.14,111.56 260.52,110.62 263.90,111.36 267.28,110.90 270.66,111.30 274.04,110.18 277.42,111.35 280.80,111.38 284.18,111.50 287.56,110.25 290.94,111.14 294.32,110.68 297.70,111.17 301.08,110.70 304.46,111.30 307.84,110.66 311.22,111.52 314.60,111.48 317.98,111.83 321.36,111.04 324.74,112.20 328.12,112.50 331.50,112.13 334.88,111.75 338.26,112.40 341.64,112.02 345.02,112.74 348.40,112.72 351.78,113.15 355.16,112.64 358.54,113.63 361.92,113.90 365.30,113.79 368.68,113.53 372.06,114.17 375.44,113.93 378.82,114.61 382.20,114.64 385.58,115.10 388.96,114.74 392.34,115.65 395.72,115.94 399.10,115.92 402.48,115.78 405.86,116.38 409.24,116.22 412.62,116.89 416.00,117.00 419.38,117.45 422.76,117.19 426.14,118.06 429.52,118.39 432.90,118.36 436.28,118.34 439.66,118.89 443.04,118.78 446.42,119.47 449.80,119.66 453.18,120.08 456.56,119.88 459.94,120.73 463.32,120.51 466.70,121.04 470.08,121.13 473.46,121.63 476.84,121.54 480.22,122.25 483.60,122.53 486.98,122.91 490.36,122.74 493.74,123.29 497.12,123.30 500.50,123.89 503.88,124.08 507.26,124.52 510.64,124.45 514.02,125.19 517.40,125.54 520.78,125.61 524.16,125.73 527.54,126.22 530.92,126.22 534.30,126.87 537.68,127.14 541.06,127.54 544.44,127.46 547.82,127.99 551.20,128.05 554.58,128.61 557.96,128.83 561.34,129.26 564.72,129.25 568.10,129.94 571.48,130.30 574.86,130.39 578.24,130.57 581.62,131.03 585.00,131.07 588.38,131.69 591.76,131.99 595.14,132.37 598.52,132.35 601.90,132.83 605.28,132.91 608.66,133.47 612.04,133.74 615.42,134.14 618.80,134.16 622.18,134.83 625.56,134.76 628.94,135.28 632.32,135.51 635.70,135.93 639.08,135.98 642.46,136.61 645.84,136.96 649.22,137.10 652.60,137.31 655.98,137.74 659.36,137.82 662.74,138.40 666.12,138.72 669.50,139.08 672.88,139.12 676.26,139.55 679.64,139.66 683.02,140.20 686.40,140.50 689.78,140.88 693.16,140.93 696.54,141.38 699.92,141.50 703.30,142.01 706.68,142.29 710.06,142.67 713.44,142.75 716.82,143.36 720.20,143.34 723.58,143.83 726.96,144.09 730.34,144.48 733.72,144.57 737.10,145.15 740.48,145.18 743.86,145.64 747.24,145.89 750.62,146.28 754.00,146.39 757.38,146.94 760.76,147.28 764.14,147.44 767.52,147.68 770.90,148.07 774.28,148.20 777.66,148.73 781.04,149.06 784.42,149.24 787.80,149.48 791.18,149.87 794.56,150.00 797.94,150.51 801.32,150.83 804.70,151.17 808.08,151.27 811.46,151.65 814.84,151.79 818.22,152.29 821.60,152.60 824.98,152.94 828.36,153.05 831.74,153.43 835.12,153.58 838.50,154.06 841.88,154.37 845.26,154.71 848.64,154.82 852.02,155.20 855.40,155.35 858.78,155.82 862.16,156.13 865.54,156.46 868.92,156.58 872.30,156.95 875.68,157.11 879.06,157.57 882.44,157.88 885.82,158.21 889.20,158.33 892.58,158.70 895.96,158.86 899.34,159.32 902.72,159.62 906.10,159.95 906.10,450.00" fill="url(#prussian-fill)"/>
+  <polyline points="105.04,188.92 108.42,202.97 111.80,201.81 115.18,182.85 118.56,163.74 121.94,168.56 125.32,163.95 128.70,157.90 132.08,148.19 135.46,149.68 138.84,144.57 142.22,143.18 145.60,138.02 148.98,137.97 152.36,132.91 155.74,133.73 159.12,131.13 162.50,130.27 165.88,125.42 169.26,127.43 172.64,126.40 176.02,125.10 179.40,120.49 182.78,123.18 186.16,123.19 189.54,120.56 192.92,117.24 196.30,118.66 199.68,117.16 203.06,117.12 206.44,115.17 209.82,115.89 213.20,114.12 216.58,114.93 219.96,113.97 223.34,114.19 226.72,112.24 230.10,113.64 233.48,113.42 236.86,113.26 240.24,111.20 243.62,112.40 247.00,111.69 250.38,111.90 253.76,110.81 257.14,111.56 260.52,110.62 263.90,111.36 267.28,110.90 270.66,111.30 274.04,110.18 277.42,111.35 280.80,111.38 284.18,111.50 287.56,110.25 290.94,111.14 294.32,110.68 297.70,111.17 301.08,110.70 304.46,111.30 307.84,110.66 311.22,111.52 314.60,111.48 317.98,111.83 321.36,111.04 324.74,112.20 328.12,112.50 331.50,112.13 334.88,111.75 338.26,112.40 341.64,112.02 345.02,112.74 348.40,112.72 351.78,113.15 355.16,112.64 358.54,113.63 361.92,113.90 365.30,113.79 368.68,113.53 372.06,114.17 375.44,113.93 378.82,114.61 382.20,114.64 385.58,115.10 388.96,114.74 392.34,115.65 395.72,115.94 399.10,115.92 402.48,115.78 405.86,116.38 409.24,116.22 412.62,116.89 416.00,117.00 419.38,117.45 422.76,117.19 426.14,118.06 429.52,118.39 432.90,118.36 436.28,118.34 439.66,118.89 443.04,118.78 446.42,119.47 449.80,119.66 453.18,120.08 456.56,119.88 459.94,120.73 463.32,120.51 466.70,121.04 470.08,121.13 473.46,121.63 476.84,121.54 480.22,122.25 483.60,122.53 486.98,122.91 490.36,122.74 493.74,123.29 497.12,123.30 500.50,123.89 503.88,124.08 507.26,124.52 510.64,124.45 514.02,125.19 517.40,125.54 520.78,125.61 524.16,125.73 527.54,126.22 530.92,126.22 534.30,126.87 537.68,127.14 541.06,127.54 544.44,127.46 547.82,127.99 551.20,128.05 554.58,128.61 557.96,128.83 561.34,129.26 564.72,129.25 568.10,129.94 571.48,130.30 574.86,130.39 578.24,130.57 581.62,131.03 585.00,131.07 588.38,131.69 591.76,131.99 595.14,132.37 598.52,132.35 601.90,132.83 605.28,132.91 608.66,133.47 612.04,133.74 615.42,134.14 618.80,134.16 622.18,134.83 625.56,134.76 628.94,135.28 632.32,135.51 635.70,135.93 639.08,135.98 642.46,136.61 645.84,136.96 649.22,137.10 652.60,137.31 655.98,137.74 659.36,137.82 662.74,138.40 666.12,138.72 669.50,139.08 672.88,139.12 676.26,139.55 679.64,139.66 683.02,140.20 686.40,140.50 689.78,140.88 693.16,140.93 696.54,141.38 699.92,141.50 703.30,142.01 706.68,142.29 710.06,142.67 713.44,142.75 716.82,143.36 720.20,143.34 723.58,143.83 726.96,144.09 730.34,144.48 733.72,144.57 737.10,145.15 740.48,145.18 743.86,145.64 747.24,145.89 750.62,146.28 754.00,146.39 757.38,146.94 760.76,147.28 764.14,147.44 767.52,147.68 770.90,148.07 774.28,148.20 777.66,148.73 781.04,149.06 784.42,149.24 787.80,149.48 791.18,149.87 794.56,150.00 797.94,150.51 801.32,150.83 804.70,151.17 808.08,151.27 811.46,151.65 814.84,151.79 818.22,152.29 821.60,152.60 824.98,152.94 828.36,153.05 831.74,153.43 835.12,153.58 838.50,154.06 841.88,154.37 845.26,154.71 848.64,154.82 852.02,155.20 855.40,155.35 858.78,155.82 862.16,156.13 865.54,156.46 868.92,156.58 872.30,156.95 875.68,157.11 879.06,157.57 882.44,157.88 885.82,158.21 889.20,158.33 892.58,158.70 895.96,158.86 899.34,159.32 902.72,159.62 906.10,159.95" fill="none" stroke="#123B5D" stroke-width="2.4"/>
+  <circle cx="84.8" cy="407.4" r="3.6" fill="#9A3412" stroke="#FFFFFF" stroke-width="1.5"/>
+  <text x="96.8" y="403.4" text-anchor="start" class="anno-mono" fill="#9A3412">2H</text>
+  <circle cx="88.1" cy="341.6" r="3.6" fill="#9A3412" stroke="#FFFFFF" stroke-width="1.5"/>
+  <text x="100.1" y="345.6" text-anchor="start" class="anno-mono" fill="#9A3412">3H</text>
+  <circle cx="91.5" cy="178.8" r="4.8" fill="#9A3412" stroke="#FFFFFF" stroke-width="1.5"/>
+  <text x="105.5" y="170.8" text-anchor="start" class="anno-mono" fill="#9A3412">4He (7.07)</text>
+  <circle cx="118.6" cy="155.6" r="3.6" fill="#123B5D" stroke="#FFFFFF" stroke-width="1.5"/>
+  <text x="132.6" y="149.6" text-anchor="start" class="anno-mono" fill="#123B5D">12C</text>
+  <circle cx="132.1" cy="144.2" r="3.6" fill="#123B5D" stroke="#FFFFFF" stroke-width="1.5"/>
+  <text x="146.1" y="158.2" text-anchor="start" class="anno-mono" fill="#123B5D">16O</text>
+  <circle cx="267.3" cy="113.0" r="4.8" fill="#1F6E5C" stroke="#FFFFFF" stroke-width="1.5"/>
+  <text x="277.3" y="99.0" text-anchor="start" class="anno-mono" fill="#1F6E5C">56Fe (8.79)</text>
+  <circle cx="382.2" cy="116.1" r="3.6" fill="#123B5D" stroke="#FFFFFF" stroke-width="1.5"/>
+  <text x="382.2" y="102.1" text-anchor="middle" class="anno-mono" fill="#123B5D">90Zr</text>
+  <circle cx="534.3" cy="128.1" r="3.6" fill="#123B5D" stroke="#FFFFFF" stroke-width="1.5"/>
+  <text x="534.3" y="114.1" text-anchor="middle" class="anno-mono" fill="#123B5D">135Xe</text>
+  <circle cx="781.0" cy="148.4" r="3.6" fill="#123B5D" stroke="#FFFFFF" stroke-width="1.5"/>
+  <text x="773.0" y="134.4" text-anchor="end" class="anno-mono" fill="#123B5D">208Pb</text>
+  <circle cx="872.3" cy="159.0" r="4.8" fill="#9A3412" stroke="#FFFFFF" stroke-width="1.5"/>
+  <text x="862.3" y="181.0" text-anchor="end" class="anno-mono" fill="#9A3412">235U (7.59)</text>
+  <text x="173" y="106" text-anchor="middle" class="badge" fill="#1F6E5C">FUSION RELEASE ZONE</text>
+  <path d="M 91.5 373.3 Q 165.9 266.0 226.7 158.7" fill="none" stroke="#1F6E5C" stroke-width="1.6" stroke-dasharray="5 3" marker-end="url(#arrow-pine)"/>
+  <text x="159.1" y="331.2" class="anno" fill="#1F6E5C">D + T -&gt; 4He + n</text>
+  <text x="159.1" y="352.2" class="anno-mono" fill="#4B5563">Q = +17.59 MeV</text>
+  <text x="591.8" y="106" text-anchor="middle" class="badge" fill="#9A3412">FISSION RELEASE ZONE (A &gt; 56)</text>
+  <path d="M 862.2 177.8 Q 669.5 208.5 483.6 147.2" fill="none" stroke="#9A3412" stroke-width="1.6" stroke-dasharray="5 3" marker-end="url(#arrow-terracotta)"/>
+  <text x="669.5" y="231.5" text-anchor="middle" class="anno" fill="#9A3412">235U(n, f) -&gt; Fission Products + 2.43 n</text>
+  <text x="669.5" y="252.6" text-anchor="middle" class="anno-mono" fill="#4B5563">Q ~ 200 MeV (~0.85 MeV / nucleon)</text>
+  <rect x="525" y="316" width="380" height="116" rx="4" fill="#FAF9F6" stroke="#E2DFD7"/>
+  <text x="539" y="338" class="panel-title">Bethe-Weizsaecker SEMF Coefficients</text>
+  <text x="539" y="360" class="anno-mono" fill="#123B5D">B = a_v A - a_s A^(2/3) - a_c Z(Z-1)/A^(1/3)</text>
+  <text x="561" y="378" class="anno-mono" fill="#123B5D">- a_a (A-2Z)^2 / A +/- a_p / sqrt(A)</text>
+  <text x="539" y="402" class="tick">a_v = 15.75  a_s = 17.80  a_c = 0.711 MeV</text>
+  <text x="539" y="420" class="tick">a_a = 23.70  a_p = 11.18 MeV  (peak: 56Fe / 62Ni)</text>
+  <rect x="78" y="82" width="845" height="368" fill="none" stroke="#374151" stroke-width="1.2"/>
+  <text x="500.5" y="502" text-anchor="middle" class="axis-label">Mass Number A = Z + N</text>
+  <text x="24" y="266.0" text-anchor="middle" transform="rotate(-90 24 266.0)" class="axis-label">Binding Energy per Nucleon B / A (MeV)</text>
+</svg>

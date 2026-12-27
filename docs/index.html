@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reactor Physics Atlas · Neutronics &amp; Kinetics Workbench</title>
+  <meta name="description" content="18-chapter Nuclear Reactor Physics monograph, 2D two-group PWR criticality solver, 6-group point kinetics & Xenon-135 dead-time workbench by Zefeng Zhang (Harbin Engineering University)." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" />
+  <link rel="stylesheet" href="vendor/katex.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Compact Archival Navigation Bar -->
+  <header class="topbar">
+    <div class="topbar-left">
+      <a class="portal-link" href="https://zephyr-zzf27.github.io/" title="Back to Zephyr-zzf27 Portal">
+        <span class="portal-arrow">&larr;</span>
+        <span data-i18n="portalLink">Zephyr-zzf27</span>
+      </a>
+      <span class="header-sep" aria-hidden="true">/</span>
+      <div class="brand">
+        <span class="brand-title" data-i18n="brandTitle">Reactor Physics Atlas</span>
+      </div>
+    </div>
+
+    <nav class="nav-tabs" role="tablist" aria-label="Primary Workbench Tabs">
+      <button class="nav-tab active" role="tab" aria-selected="true" data-tab="core" id="tab-btn-core">
+        <span class="tab-num">01</span>
+        <span data-i18n="tabCore">2D Core Criticality</span>
+      </button>
+      <button class="nav-tab" role="tab" aria-selected="false" data-tab="kinetics" id="tab-btn-kinetics">
+        <span class="tab-num">02</span>
+        <span data-i18n="tabKinetics">Kinetics &amp; Xenon</span>
+      </button>
+      <button class="nav-tab" role="tab" aria-selected="false" data-tab="atlas" id="tab-btn-atlas">
+        <span class="tab-num">03</span>
+        <span data-i18n="tabAtlas">18-Chapter Atlas</span>
+      </button>
+      <button class="nav-tab" role="tab" aria-selected="false" data-tab="ref" id="tab-btn-ref">
+        <span class="tab-num">04</span>
+        <span data-i18n="tabRef">Reference &amp; Calc</span>
+      </button>
+    </nav>
+
+    <div class="topbar-right">
+      <button class="icon-btn" id="btn-lang" title="Toggle English / 中文">中文</button>
+      <button class="icon-btn" id="btn-theme" title="Toggle Light / Matte Dark Theme">☾ Dark</button>
+      <a class="repo-btn" href="https://github.com/Zephyr-zzf27/reactor-physics-atlas" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </header>
+
+  <main class="main-shell">
+    <!-- ================================================================== -->
+    <!-- TAB 1: 2D TWO-GROUP CORE CRITICALITY WORKBENCH                     -->
+    <!-- ================================================================== -->
+    <section class="tab-panel active" id="panel-core" role="tabpanel">
+      <div class="kpi-strip">
+        <div class="kpi-card">
+          <div class="kpi-label" data-i18n="kpiKeff">Effective Multiplication k_eff</div>
+          <div class="kpi-value mono" id="kpi-keff">1.00000</div>
+          <div class="kpi-badge" id="kpi-state">CRITICAL</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label" data-i18n="kpiRho">Core Reactivity ρ</div>
+          <div class="kpi-value mono" id="kpi-rho">+0.0 pcm</div>
+          <div class="kpi-sub mono" id="kpi-rho-dollars">+0.00 $ (β = 650 pcm)</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label" data-i18n="kpiPeaking">Radial Peaking Factor F_xy</div>
+          <div class="kpi-value mono" id="kpi-peaking">1.450</div>
+          <div class="kpi-sub mono" id="kpi-flux-ratio">φ₁/φ₂ center = 4.90</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label" data-i18n="kpiSolver">25×25 Two-Group FD Solver</div>
+          <div class="kpi-value mono" id="kpi-iters">42 iters</div>
+          <div class="kpi-sub mono" id="kpi-time">Solve: 14 ms · tol 1e-6</div>
+        </div>
+      </div>
+
+      <div class="workbench-grid">
+        <!-- Left Controls Column -->
+        <aside class="control-column">
+          <div class="card">
+            <div class="card-head">
+              <h2 data-i18n="coreParamsTitle">Core Parameters</h2>
+              <span class="pill-tag">PWR 2G</span>
+            </div>
+
+            <div class="control-group">
+              <div class="control-row">
+                <label for="slider-enrichment" data-i18n="lblEnrichment">²³⁵U Enrichment (wt%)</label>
+                <span class="mono val-chip" id="val-enrichment">3.20%</span>
+              </div>
+              <input type="range" id="slider-enrichment" min="2.0" max="5.0" step="0.05" value="3.20" />
+            </div>
+
+            <div class="control-group">
+              <div class="control-row">
+                <label for="slider-boron" data-i18n="lblBoron">Soluble Boron (ppm)</label>
+                <span class="mono val-chip" id="val-boron">1330 ppm</span>
+              </div>
+              <input type="range" id="slider-boron" min="0" max="2800" step="10" value="1330" />
+            </div>
+
+            <div class="control-group">
+              <div class="control-row">
+                <label data-i18n="lblReflector">Boundary</label>
+                <div class="seg-group">
+                  <button class="seg-btn active" data-refl="water" id="btn-refl-water" data-i18n="optReflWater">H₂O Reflected</button>
+                  <button class="seg-btn" data-refl="bare" id="btn-refl-bare" data-i18n="optReflBare">Bare Core</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="control-group">
+              <div class="control-row">
+                <label data-i18n="lblField">Field</label>
+                <div class="seg-group">
+                  <button class="seg-btn active" data-field="phi2" id="btn-field-phi2">φ₂ Thermal</button>
+                  <button class="seg-btn" data-field="phi1" id="btn-field-phi1">φ₁ Fast</button>
+                  <button class="seg-btn" data-field="power" id="btn-field-power">Power</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="divider"></div>
+
+            <div class="card-head compact">
+              <h3 data-i18n="rodBanksTitle">Control Rod Banks (Ag–In–Cd)</h3>
+            </div>
+            <div class="rod-grid">
+              <button class="rod-btn" data-bank="A" id="btn-bank-A">
+                <span class="rod-indicator"></span> Bank A <small>(×1)</small>
+              </button>
+              <button class="rod-btn" data-bank="B" id="btn-bank-B">
+                <span class="rod-indicator"></span> Bank B <small>(×4)</small>
+              </button>
+              <button class="rod-btn" data-bank="C" id="btn-bank-C">
+                <span class="rod-indicator"></span> Bank C <small>(×4)</small>
+              </button>
+              <button class="rod-btn" data-bank="D" id="btn-bank-D">
+                <span class="rod-indicator"></span> Bank D <small>(×4)</small>
+              </button>
+            </div>
+
+            <div class="divider"></div>
+
+            <div class="card-head compact">
+              <h3 data-i18n="presetsTitle">Scenarios</h3>
+            </div>
+            <div class="preset-grid">
+              <button class="action-btn primary" id="btn-find-crit" data-i18n="btnFindCrit">Critical Boron (k = 1)</button>
+              <button class="action-btn" id="btn-preset-aro" data-i18n="btnPresetARO">All Rods Out (ARO)</button>
+              <button class="action-btn" id="btn-preset-tilt" data-i18n="btnPresetTilt">Stuck Rod Tilt</button>
+              <button class="action-btn danger" id="btn-preset-allin" data-i18n="btnPresetAllIn">All Rods In (ARI)</button>
+            </div>
+          </div>
+        </aside>
+
+        <!-- Right Visualization Column -->
+        <div class="viz-column">
+          <div class="card heatmap-card">
+            <div class="card-head">
+              <div>
+                <h2 id="heatmap-title" data-i18n="heatmapTitle">2D Thermal Neutron Flux φ₂(x, y)</h2>
+                <div class="card-sub mono" data-i18n="heatmapSub">250 × 250 cm (Δx = 10 cm) · Click fuel cell to toggle rod</div>
+              </div>
+              <div class="colorbar-wrap">
+                <span class="mono cb-min">0.0</span>
+                <div class="colorbar" id="core-colorbar"></div>
+                <span class="mono cb-max">1.0</span>
+              </div>
+            </div>
+            <div class="canvas-stage heatmap-stage">
+              <canvas id="canvas-core-2d"></canvas>
+              <div class="hover-readout mono" id="core-hover-info">Hover over grid for cell coordinates and flux</div>
+            </div>
+          </div>
+
+          <div class="card slice-card">
+            <div class="card-head">
+              <div>
+                <h2 data-i18n="sliceTitle">1D Centerline Profile (y = 0)</h2>
+                <div class="card-sub mono" data-i18n="sliceSub">Normalized φ₁(x), φ₂(x), and fission power across core–reflector interface</div>
+              </div>
+              <div class="inline-legend">
+                <span class="leg-item"><i class="swatch terracotta"></i> φ₁ Fast</span>
+                <span class="leg-item"><i class="swatch prussian"></i> φ₂ Thermal</span>
+                <span class="leg-item"><i class="swatch pine"></i> Power</span>
+              </div>
+            </div>
+            <div class="canvas-stage slice-stage">
+              <canvas id="canvas-core-slice"></canvas>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================== -->
+    <!-- TAB 2: POINT KINETICS & XENON-135 TRANSIENT LAB                    -->
+    <!-- ================================================================== -->
+    <section class="tab-panel" id="panel-kinetics" role="tabpanel">
+      <div class="lab-split">
+        <!-- Left Lab: Point Kinetics -->
+        <div class="card lab-card">
+          <div class="card-head">
+            <div>
+              <h2 data-i18n="pkTitle">Six-Group Point Reactor Kinetics</h2>
+              <div class="card-sub mono" data-i18n="pkSub">Crank–Nicolson Schur-eliminated solver · Keepin (1965) delayed groups</div>
+            </div>
+            <span class="pill-tag" id="pk-status-badge">STEADY · 1.000×</span>
+          </div>
+
+          <div class="mini-kpi-row">
+            <div class="mini-kpi">
+              <span class="mk-lbl" data-i18n="pkPower">Relative Power n/n₀</span>
+              <strong class="mono" id="pk-kpi-power">1.000</strong>
+            </div>
+            <div class="mini-kpi">
+              <span class="mk-lbl" data-i18n="pkRho">Net Reactivity ρ</span>
+              <strong class="mono" id="pk-kpi-rho">+0.0 pcm (+0.00$)</strong>
+            </div>
+            <div class="mini-kpi">
+              <span class="mk-lbl" data-i18n="pkPeriod">Inhour Period T</span>
+              <strong class="mono" id="pk-kpi-period">∞ s</strong>
+            </div>
+            <div class="mini-kpi">
+              <span class="mk-lbl" data-i18n="pkTime">Elapsed Time t</span>
+              <strong class="mono" id="pk-kpi-time">0.0 s</strong>
+            </div>
+          </div>
+
+          <div class="canvas-stage lab-stage">
+            <canvas id="canvas-pk"></canvas>
+          </div>
+
+          <div class="pk-controls">
+            <div class="step-btn-row">
+              <button class="action-btn" data-step="0.15">+$0.15</button>
+              <button class="action-btn" data-step="0.30">+$0.30</button>
+              <button class="action-btn warn" data-step="0.50">+$0.50</button>
+              <button class="action-btn" data-step="-0.50">-$0.50</button>
+              <button class="action-btn danger" data-step="-5.00" data-i18n="btnScram">SCRAM (-$5)</button>
+              <button class="action-btn primary" id="btn-pk-reset" data-i18n="btnPkReset">Reset</button>
+            </div>
+
+            <div class="control-row-grid">
+              <div class="control-group compact">
+                <div class="control-row">
+                  <label for="slider-pk-rho" data-i18n="lblPkExtRho">External Reactivity (pcm)</label>
+                  <span class="mono val-chip" id="val-pk-rho">0 pcm</span>
+                </div>
+                <input type="range" id="slider-pk-rho" min="-1500" max="550" step="5" value="0" />
+              </div>
+
+              <div class="toggle-stack">
+                <label class="switch-row">
+                  <input type="checkbox" id="chk-doppler" />
+                  <span data-i18n="chkDoppler">Doppler Fuel Feedback (α_F = -2.5 pcm/K)</span>
+                </label>
+                <div class="seg-group small">
+                  <button class="seg-btn active" data-fuel="u235" id="btn-fuel-u235">²³⁵U (β=650)</button>
+                  <button class="seg-btn" data-fuel="pu239" id="btn-fuel-pu239">²³⁹Pu (β=210)</button>
+                  <button class="seg-btn" id="btn-pk-log" data-i18n="btnLogScale">Log Y</button>
+                  <button class="seg-btn active" id="btn-pk-pause" data-i18n="btnPause">Running</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Lab: Xenon-135 Poisoning & Dead-Time -->
+        <div class="card lab-card">
+          <div class="card-head">
+            <div>
+              <h2 data-i18n="xeTitle">¹³⁵I → ¹³⁵Xe Poisoning &amp; Dead-Time</h2>
+              <div class="card-sub mono" data-i18n="xeSub">T₁/₂ = 6.7 h → 9.2 h · σ_aX = 2.65 Mb</div>
+            </div>
+            <span class="pill-tag" id="xe-lockout-badge">RESTART OK</span>
+          </div>
+
+          <div class="mini-kpi-row">
+            <div class="mini-kpi">
+              <span class="mk-lbl" data-i18n="xeEq">Equilibrium |ρ_Xe|</span>
+              <strong class="mono" id="xe-kpi-eq">2,954 pcm</strong>
+            </div>
+            <div class="mini-kpi">
+              <span class="mk-lbl" data-i18n="xePeak">Peak Poison |ρ_max|</span>
+              <strong class="mono" id="xe-kpi-peak">13,456 pcm</strong>
+            </div>
+            <div class="mini-kpi">
+              <span class="mk-lbl" data-i18n="xeTpeak">Time to Peak</span>
+              <strong class="mono" id="xe-kpi-tpeak">10.27 h</strong>
+            </div>
+            <div class="mini-kpi">
+              <span class="mk-lbl" data-i18n="xeDead">Dead-Time Window</span>
+              <strong class="mono" id="xe-kpi-dead">17.8 h</strong>
+            </div>
+          </div>
+
+          <div class="canvas-stage lab-stage">
+            <canvas id="canvas-xenon"></canvas>
+          </div>
+
+          <div class="xe-controls">
+            <div class="control-group compact">
+              <div class="control-row">
+                <label for="slider-xe-flux" data-i18n="lblXeFlux">Pre-Shutdown Thermal Flux φ₀ (×10¹³ n/cm²s)</label>
+                <span class="mono val-chip" id="val-xe-flux">10.0 × 10¹³</span>
+              </div>
+              <input type="range" id="slider-xe-flux" min="0.5" max="25.0" step="0.5" value="10.0" />
+            </div>
+
+            <div class="control-group compact">
+              <div class="control-row">
+                <label for="slider-xe-excess" data-i18n="lblXeExcess">Excess Reactivity Margin (pcm)</label>
+                <span class="mono val-chip" id="val-xe-excess">10,000 pcm</span>
+              </div>
+              <input type="range" id="slider-xe-excess" min="2000" max="22000" step="250" value="10000" />
+            </div>
+
+            <div class="seg-group">
+              <button class="seg-btn active" data-xe-mode="shutdown" id="btn-xe-shutdown" data-i18n="optXeShutdown">Shutdown (100% → 0%)</button>
+              <button class="seg-btn" data-xe-mode="loadfollow" id="btn-xe-loadfollow" data-i18n="optXeLoad">Load Follow (100% → 50%)</button>
+              <button class="seg-btn" data-xe-mode="startup" id="btn-xe-startup" data-i18n="optXeStartup">Startup (0% → 100%)</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================== -->
+    <!-- TAB 3: 18-CHAPTER ILLUSTRATED KNOWLEDGE ATLAS                      -->
+    <!-- ================================================================== -->
+    <section class="tab-panel" id="panel-atlas" role="tabpanel">
+      <div class="atlas-layout">
+        <aside class="atlas-sidebar card">
+          <div class="sidebar-search-wrap">
+            <input type="search" id="atlas-search" placeholder="Search 18 chapters, equations, topics..." autocomplete="off" />
+            <div class="search-meta mono" id="atlas-count">18 / 18 chapters</div>
+          </div>
+          <div class="chapter-list" id="chapter-list"></div>
+        </aside>
+
+        <article class="atlas-reader card">
+          <div class="reader-toolbar">
+            <div class="reader-meta">
+              <span class="pill-tag" id="reader-tier">TIER I</span>
+              <span class="mono" id="reader-num">Chapter 01 / 18</span>
+            </div>
+            <div class="reader-nav-btns">
+              <button class="action-btn small" id="btn-toggle-dag" data-i18n="btnToggleDag">Curriculum Map</button>
+              <button class="action-btn small" id="btn-prev-ch">&larr; Prev</button>
+              <button class="action-btn small primary" id="btn-next-ch">Next &rarr;</button>
+            </div>
+          </div>
+
+          <div class="dag-drawer hidden" id="dag-drawer">
+            <img src="assets/figures/06-curriculum-dag.svg" alt="18-Chapter Reactor Physics Curriculum Dependency Map" />
+          </div>
+
+          <div class="markdown-body" id="chapter-content"></div>
+
+          <div class="reader-footer">
+            <button class="action-btn" id="btn-prev-ch-bottom">&larr; Previous Chapter</button>
+            <button class="action-btn primary" id="btn-next-ch-bottom">Next Chapter &rarr;</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================================================================== -->
+    <!-- TAB 4: CANONICAL REFERENCE, CHEATSHEET & CALCULATOR                -->
+    <!-- ================================================================== -->
+    <section class="tab-panel" id="panel-ref" role="tabpanel">
+      <div class="ref-top-grid">
+        <div class="card">
+          <div class="card-head">
+            <h2 data-i18n="calcTitle">Unit &amp; State Converter</h2>
+            <span class="pill-tag">SI / CGS</span>
+          </div>
+          <div class="calc-grid">
+            <div class="calc-box">
+              <label for="calc-keff">Multiplication Factor k_eff</label>
+              <input type="number" id="calc-keff" value="1.00325" step="0.0005" min="0.1" max="2.0" />
+              <div class="calc-out mono" id="calc-keff-out">ρ = +323.9 pcm | +0.498 $</div>
+            </div>
+            <div class="calc-box">
+              <label for="calc-thalf">Half-Life T₁/₂ (hours)</label>
+              <input type="number" id="calc-thalf" value="6.57" step="0.1" min="0.0001" />
+              <div class="calc-out mono" id="calc-thalf-out">λ = 2.931e-5 s⁻¹ | τ = 9.48 h</div>
+            </div>
+            <div class="calc-box">
+              <label for="calc-temp">Moderator Temperature T (K)</label>
+              <input type="number" id="calc-temp" value="580" step="5" min="20" max="2500" />
+              <div class="calc-out mono" id="calc-temp-out">E_p = 0.0500 eV | v_p = 3092 m/s</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <h2 data-i18n="textbookTitle">Primary Textbook Crosswalk</h2>
+            <span class="pill-tag">5 References</span>
+          </div>
+          <div class="crosswalk-list">
+            <div class="cw-item">
+              <strong>谢仲生</strong> · 《核反应堆物理分析》（第 4 版，西安交通大学出版社）
+              <span>Ch. 01–16 · Core Chinese Curriculum</span>
+            </div>
+            <div class="cw-item">
+              <strong>Lamarsh &amp; Baratta</strong> · <em>Introduction to Nuclear Engineering</em> (4th Ed.)
+              <span>Ch. 01–08, 10–12, 14, 17</span>
+            </div>
+            <div class="cw-item">
+              <strong>Duderstadt &amp; Hamilton</strong> · <em>Nuclear Reactor Analysis</em> (1976)
+              <span>Ch. 03–16 · Diffusion, Transport, Perturbation, Burnup</span>
+            </div>
+            <div class="cw-item">
+              <strong>W. M. Stacey</strong> · <em>Nuclear Reactor Physics</em> (3rd Ed.) &amp; <strong>G. R. Keepin</strong> (1965)
+              <span>Ch. 09–18 · Multi-Group, Delayed Neutrons, Fuel Cycle &amp; Gen-IV</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="ref-subtabs seg-group">
+        <button class="seg-btn active" data-ref-view="cheatsheet" id="btn-ref-cheatsheet" data-i18n="refCheatsheet">Formula Cheatsheet</button>
+        <button class="seg-btn" data-ref-view="glossary" id="btn-ref-glossary" data-i18n="refGlossary">Bilingual Glossary (EN / 中文)</button>
+        <button class="seg-btn" data-ref-view="gallery" id="btn-ref-gallery" data-i18n="refGallery">Vector Figures (6)</button>
+      </div>
+
+      <div class="card ref-body-card">
+        <div class="markdown-body" id="ref-content"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>© 2026 <strong>Zefeng Zhang (张泽峰 · Zephyr-zzf27)</strong> · College of Nuclear Science &amp; Technology, Harbin Engineering University</span>
+    <span>Offline KaTeX &amp; Marked · MIT License</span>
+  </footer>
+
+  <script src="vendor/katex.min.js"></script>
+  <script src="vendor/auto-render.min.js"></script>
+  <script src="vendor/marked.umd.js"></script>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

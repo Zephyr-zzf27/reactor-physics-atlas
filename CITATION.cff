@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this reactor physics knowledge atlas, numerical solver library, or interactive browser workbench in your coursework or research, please cite it as below."
+type: software
+title: "Reactor Physics Atlas: 18-Chapter Nuclear Reactor Physics Notes, Verified Numerical Solvers, and Interactive Neutronics Workbench"
+authors:
+  - family-names: "Zhang"
+    given-names: "Zefeng"
+    alias: "Zephyr-zzf27"
+    email: "3526575431@qq.com"
+    affiliation: "College of Nuclear Science and Technology, Harbin Engineering University"
+repository-code: "https://github.com/Zephyr-zzf27/reactor-physics-atlas"
+url: "https://zephyr-zzf27.github.io/reactor-physics-atlas/"
+license: MIT
+version: "1.0.0"
+date-released: "2026-06-01"
+keywords:
+  - nuclear engineering
+  - reactor physics
+  - neutron diffusion
+  - point kinetics
+  - xenon poisoning
+  - bateman equations
+  - PWR
+  - HPR1000
+  - educational software
