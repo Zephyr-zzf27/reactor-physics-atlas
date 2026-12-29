@@ -8,7 +8,7 @@
 [![单元测试](https://img.shields.io/badge/数值验证-21%2F21_全部通过-1F6E5C?style=flat-square)](tests/test_solvers.py)
 [![开源协议: MIT](https://img.shields.io/badge/开源协议-MIT-6B7280?style=flat-square)](LICENSE)
 
-[打开交互工作台](https://zephyr-zzf27.github.io/reactor-physics-atlas/) · [English README](README.md) · [核心公式速查手册](notes/CHEATSHEET.md) · [中英双语专业词典](notes/GLOSSARY.md)
+[打开交互工作台](https://zephyr-zzf27.github.io/reactor-physics-atlas/?lang=zh) · [English README](README.md) · [18 章中文讲义](notes-zh/) · [核心公式速查手册](notes-zh/CHEATSHEET.md) · [中英双语专业词典](notes-zh/GLOSSARY.md)
 
 ---
 

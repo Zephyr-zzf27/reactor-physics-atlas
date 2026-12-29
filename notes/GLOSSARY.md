@@ -18,7 +18,7 @@
 | **Delayed Neutron Fraction** | 有效缓发中子份额 | $\beta_{\text{eff}}$ | Importance-weighted fraction of fission neutrons emitted via precursor $\beta^-$ decay |
 | **Departure from Nucleate Boiling (DNB)** | 偏离泡核沸腾 | DNBR $> 1.3$ | Critical heat flux transition from nucleate to insulating film boiling |
 | **Diffusion Length** | 扩散长度 | $L = \sqrt{D/\Sigma_a}$ (cm) | Root-mean-square crow-flight migration scale ($\overline{r^2} = 6 L^2$) |
-| **Dollar ($)** | 美元（反应性单位） | $1\,\$ = \beta_{\text{eff}}$ | Reactivity normalized to effective delayed neutron fraction ($100\text{ cents}$) |
+| **Dollar ($\text{\$}$)** | 美元（反应性单位） | $1\,\text{\$} = \beta_{\text{eff}}$ | Reactivity normalized to effective delayed neutron fraction ($100\text{ cents}$) |
 | **Doppler Broadening** | 多普勒展宽 | $\Delta_D = \sqrt{4E_0 k_B T / A}$ | Thermal broadening of $^{238}\text{U}$ capture resonances yielding prompt $\alpha_F < 0$ |
 | **Effective Multiplication Factor** | 有效增殖因数 | $k_{\text{eff}}$ | Ratio of neutrons produced in one generation to total neutrons lost |
 | **Extrapolation Distance** | 外推距离 | $d = 2.131\, D$ (cm) | Distance outside a vacuum boundary where extrapolated diffusion flux hits zero |

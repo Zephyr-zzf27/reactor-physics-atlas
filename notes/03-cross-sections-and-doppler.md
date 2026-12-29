@@ -40,9 +40,9 @@ Across reactor energies ($10^{-3}\text{ eV}$ to $10\text{ MeV}$), $\sigma_a(E)$ 
 
 2. **Resolved Resonance Region ($1\text{ eV} \lesssim E \lesssim 10\text{ keV}$):** When $E + S_n$ matches an excited energy level $E_0$ of the compound nucleus, sharp resonances appear, described by the **single-level Breit–Wigner formula**:
    $$\sigma_\gamma(E) = \sigma_0 \frac{\Gamma_\gamma}{\Gamma} \sqrt{\frac{E_0}{E}} \frac{1}{1 + y^2}, \qquad y = \frac{2(E - E_0)}{\Gamma}$$
-   where $\Gamma = \Gamma_n + \Gamma_\gamma + \Gamma_f$ is the total resonance width (FWHM, linked to compound lifetime $\tau = \hbar/\Gamma$), and $\sigma_0 = 4\pi \lambdabar_0^2 g_J \frac{\Gamma_n}{\Gamma}$ is the zero-temperature peak cross section.
+   where $\Gamma = \Gamma_n + \Gamma_\gamma + \Gamma_f$ is the total resonance width (FWHM, linked to compound lifetime $\tau = \hbar/\Gamma$), and $\sigma_0 = 4\pi \bar{\lambda}_0^2 g_J \frac{\Gamma_n}{\Gamma}$ is the zero-temperature peak cross section ($\bar{\lambda} = \lambda_{\text{dB}} / 2\pi$).
 
-3. **Fast Continuum Region ($E \gtrsim 100\text{ keV}$):** Resonances overlap smoothly and $\sigma_t \to 2\pi(R + \lambdabar)^2$ (shadow scattering limit).
+3. **Fast Continuum Region ($E \gtrsim 100\text{ keV}$):** Resonances overlap smoothly and $\sigma_t \to 2\pi(R + \bar{\lambda})^2$ (shadow scattering limit).
 
 ---
 

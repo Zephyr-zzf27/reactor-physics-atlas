@@ -11,8 +11,14 @@
   // --------------------------------------------------------------------------
   const I18N = {
     en: {
+      pageTitle: "Reactor Physics Atlas · Neutronics & Kinetics Workbench",
       portalLink: "Zephyr-zzf27",
+      portalBackTitle: "Back to Zephyr-zzf27 Portal",
       brandTitle: "Reactor Physics Atlas",
+      langTitle: "Switch to Chinese (中文)",
+      themeTitle: "Toggle Light / Matte Dark Theme",
+      themeDark: "☾ Dark",
+      themeLight: "☀ Light",
       tabCore: "2D Core Criticality",
       tabKinetics: "Kinetics & Xenon",
       tabAtlas: "18-Chapter Atlas",
@@ -22,13 +28,21 @@
       kpiPeaking: "Radial Peaking Factor F_xy",
       kpiSolver: "25×25 Two-Group FD Solver",
       coreParamsTitle: "Core Parameters",
+      pillPwr2g: "PWR 2G",
       lblEnrichment: "²³⁵U Enrichment (wt%)",
       lblBoron: "Soluble Boron (ppm)",
       lblReflector: "Boundary",
       optReflWater: "H₂O Reflected",
       optReflBare: "Bare Core",
       lblField: "Field",
+      fieldPhi2: "φ₂ Thermal",
+      fieldPhi1: "φ₁ Fast",
+      fieldPower: "Power",
       rodBanksTitle: "Control Rod Banks (Ag–In–Cd)",
+      bankA: "Bank A",
+      bankB: "Bank B",
+      bankC: "Bank C",
+      bankD: "Bank D",
       presetsTitle: "Scenarios",
       btnFindCrit: "Critical Boron (k = 1)",
       btnPresetARO: "All Rods Out (ARO)",
@@ -36,8 +50,12 @@
       btnPresetAllIn: "All Rods In (ARI)",
       heatmapTitle: "2D Thermal Neutron Flux φ₂(x, y)",
       heatmapSub: "250 × 250 cm (Δx = 10 cm) · Click fuel cell to toggle rod",
+      hoverHint: "Hover over grid for cell coordinates and flux",
       sliceTitle: "1D Centerline Profile (y = 0)",
       sliceSub: "Normalized φ₁(x), φ₂(x), and fission power across core–reflector interface",
+      legPhi1: "φ₁ Fast",
+      legPhi2: "φ₂ Thermal",
+      legPower: "Power",
       pkTitle: "Six-Group Point Reactor Kinetics",
       pkSub: "Crank–Nicolson Schur-eliminated solver · Keepin (1965) delayed groups",
       pkPower: "Relative Power n/n₀",
@@ -64,7 +82,13 @@
       optXeStartup: "Startup (0% → 100%)",
       btnToggleDag: "Curriculum Map",
       calcTitle: "Unit & State Converter",
+      pillUnits: "SI / CGS",
       textbookTitle: "Primary Textbook Crosswalk",
+      pillRefs: "5 References",
+      cw1: "Ch. 01–16 · Core Chinese Curriculum",
+      cw2: "Ch. 01–08, 10–12, 14, 17",
+      cw3: "Ch. 03–16 · Diffusion, Transport, Perturbation, Burnup",
+      cw4: "Ch. 09–18 · Multi-Group, Delayed Neutrons, Fuel Cycle & Gen-IV",
       refCheatsheet: "Formula Cheatsheet",
       refGlossary: "Bilingual Glossary (EN / 中文)",
       refGallery: "Vector Figures (6)",
@@ -76,10 +100,19 @@
       calcKeff: "Multiplication Factor k_eff",
       calcThalf: "Half-Life T₁/₂ (hours)",
       calcTemp: "Moderator Temperature T (K)",
+      footerName: "Zefeng Zhang (张泽峰 · Zephyr-zzf27)",
+      footerAffil: "College of Nuclear Science & Technology, Harbin Engineering University",
+      footerTech: "Offline KaTeX & Marked · MIT License",
     },
     zh: {
+      pageTitle: "核反应堆物理图谱 · 中子物理与动力学交互工作台",
       portalLink: "Zephyr-zzf27 主页",
+      portalBackTitle: "返回 Zephyr-zzf27 学术主页",
       brandTitle: "核反应堆物理图谱",
+      langTitle: "切换至英文 (English)",
+      themeTitle: "切换浅色纸面 / 哑光深色主题",
+      themeDark: "☾ 深色",
+      themeLight: "☀ 浅色",
       tabCore: "二维两群堆芯临界",
       tabKinetics: "动力学与氙中毒",
       tabAtlas: "18章图解知识库",
@@ -89,13 +122,21 @@
       kpiPeaking: "径向功率峰因子 F_xy",
       kpiSolver: "25×25 两群有限差分求解器",
       coreParamsTitle: "堆芯中子参数",
+      pillPwr2g: "压水堆两群",
       lblEnrichment: "²³⁵U 富集度 (wt%)",
       lblBoron: "可溶硼浓度 (ppm)",
       lblReflector: "边界条件",
       optReflWater: "轻水反射层",
       optReflBare: "裸堆",
       lblField: "物理场",
+      fieldPhi2: "φ₂ 热群",
+      fieldPhi1: "φ₁ 快群",
+      fieldPower: "相对功率",
       rodBanksTitle: "控制棒组 (Ag–In–Cd)",
+      bankA: "A 棒组",
+      bankB: "B 棒组",
+      bankC: "C 棒组",
+      bankD: "D 棒组",
       presetsTitle: "典型工况",
       btnFindCrit: "临界硼搜索 (k = 1)",
       btnPresetARO: "全棒提出 (ARO)",
@@ -103,8 +144,12 @@
       btnPresetAllIn: "全棒插入 (ARI)",
       heatmapTitle: "二维热中子通量分布 φ₂(x, y)",
       heatmapSub: "250 × 250 cm (Δx = 10 cm) · 点击燃料栅格插拔控制棒",
+      hoverHint: "悬停网格查看栅元坐标与中子通量",
       sliceTitle: "一维中心线剖面 (y = 0)",
       sliceSub: "堆芯–反射层界面归一化快群 φ₁(x)、热群 φ₂(x) 与裂变功率",
+      legPhi1: "φ₁ 快群",
+      legPhi2: "φ₂ 热群",
+      legPower: "裂变功率",
       pkTitle: "六组缓发中子点堆动力学",
       pkSub: "Crank–Nicolson 舒尔消元隐式求解器 · Keepin (1965) 缓发中子组",
       pkPower: "相对功率 n/n₀",
@@ -131,7 +176,13 @@
       optXeStartup: "冷态启动 (0% → 100%)",
       btnToggleDag: "课程依赖图",
       calcTitle: "单位与状态换算器",
+      pillUnits: "SI / CGS",
       textbookTitle: "教材与课程映射",
+      pillRefs: "5 部经典教材",
+      cw1: "第 01–16 章 · 国内核工程核心主干教材",
+      cw2: "第 01–08、10–12、14、17 章 · 核工程导论",
+      cw3: "第 03–16 章 · 扩散、输运、微扰理论与燃耗分析",
+      cw4: "第 09–18 章 · 多群扩散、缓发中子、燃料循环与四代堆",
       refCheatsheet: "核心公式速查",
       refGlossary: "中英双语术语表",
       refGallery: "矢量物理图集 (6)",
@@ -143,6 +194,9 @@
       calcKeff: "有效增殖因数 k_eff",
       calcThalf: "半衰期 T₁/₂ (小时)",
       calcTemp: "慢化剂温度 T (K)",
+      footerName: "张泽峰（Zefeng Zhang · Zephyr-zzf27）",
+      footerAffil: "哈尔滨工程大学核科学与技术学院",
+      footerTech: "离线 KaTeX 与 Marked 渲染 · MIT 开源协议",
     },
   };
 
@@ -286,8 +340,8 @@
     // Protect display math $$...$$ and inline math $...$ before Marked parses underscores/backslashes
     const mathTokens = [];
     const protect = (text) => {
-      // Display math first
-      let out = text.replace(/\$\$([\s\S]+?)\$\$/g, (m) => {
+      // Display math first (ignore escaped \$)
+      let out = text.replace(/(?<!\\)\$\$([\s\S]+?)(?<!\\)\$\$/g, (m) => {
         const id = mathTokens.length;
         mathTokens.push(m);
         return `@@MATHBLOCK_${id}@@`;
@@ -661,22 +715,29 @@
     document.getElementById("kpi-rho").textContent = `${sign}${res.rhoPcm.toFixed(1)} pcm`;
     document.getElementById("kpi-rho-dollars").textContent = `${sign}${(res.rhoPcm / 650).toFixed(2)} $ (β = 650 pcm)`;
     document.getElementById("kpi-peaking").textContent = res.peaking.toFixed(3);
-    document.getElementById("kpi-flux-ratio").textContent = `φ₁/φ₂ center = ${res.centerRatio.toFixed(2)}`;
-    document.getElementById("kpi-iters").textContent = `${res.iters} iters`;
-    document.getElementById("kpi-time").textContent = `Solve: ${res.solveMs.toFixed(1)} ms · tol 1e-6`;
+    document.getElementById("kpi-flux-ratio").textContent =
+      currentLang === "zh"
+        ? `中心通量比 φ₁/φ₂ = ${res.centerRatio.toFixed(2)}`
+        : `φ₁/φ₂ center = ${res.centerRatio.toFixed(2)}`;
+    document.getElementById("kpi-iters").textContent =
+      currentLang === "zh" ? `${res.iters} 次迭代` : `${res.iters} iters`;
+    document.getElementById("kpi-time").textContent =
+      currentLang === "zh"
+        ? `耗时 ${res.solveMs.toFixed(1)} ms · 残差 1e-6`
+        : `Solve: ${res.solveMs.toFixed(1)} ms · tol 1e-6`;
 
     const badge = document.getElementById("kpi-state");
     badge.className = "kpi-badge";
     if (Math.abs(res.rhoPcm) < 35) {
-      badge.textContent = currentLang === "zh" ? "临界 CRITICAL" : "CRITICAL";
+      badge.textContent = currentLang === "zh" ? "临界" : "CRITICAL";
     } else if (res.rhoPcm > 650) {
       badge.textContent = currentLang === "zh" ? "瞬发超临界" : "PROMPT SUPER";
       badge.classList.add("scram");
     } else if (res.rhoPcm > 0) {
-      badge.textContent = currentLang === "zh" ? "超临界 SUPER" : "SUPERCRITICAL";
+      badge.textContent = currentLang === "zh" ? "超临界" : "SUPERCRITICAL";
       badge.classList.add("super");
     } else {
-      badge.textContent = currentLang === "zh" ? "次临界 SUB" : "SUBCRITICAL";
+      badge.textContent = currentLang === "zh" ? "次临界" : "SUBCRITICAL";
       badge.classList.add("sub");
     }
 
@@ -783,9 +844,17 @@
 
     // Header annotations above grid
     ctx.fillStyle = pt.secondary;
-    ctx.font = "600 10px 'JetBrains Mono', monospace";
+    ctx.font = "600 10px 'JetBrains Mono', 'Inter', sans-serif";
     ctx.textAlign = "left";
-    ctx.fillText(coreState.reflMode === "water" ? "H₂O REFLECTOR" : "VACUUM BC", ox, oy - 7);
+    const bcLabel =
+      coreState.reflMode === "water"
+        ? currentLang === "zh"
+          ? "轻水反射层 (H₂O)"
+          : "H₂O REFLECTOR"
+        : currentLang === "zh"
+        ? "真空外推边界"
+        : "VACUUM BC";
+    ctx.fillText(bcLabel, ox, oy - 7);
     ctx.textAlign = "right";
     ctx.fillText("250 × 250 cm", ox + boardSize, oy - 7);
     ctx.textAlign = "left";
@@ -923,7 +992,11 @@
     ctx.fillStyle = pt.ink;
     ctx.font = "500 11px 'Inter', sans-serif";
     ctx.textAlign = "center";
-    ctx.fillText("Position x along Midplane (cm)", ml + pw / 2, h - 6);
+    ctx.fillText(
+      currentLang === "zh" ? "中平面径向位置 x (cm)" : "Position x along Midplane (cm)",
+      ml + pw / 2,
+      h - 6
+    );
   }
 
   function searchCriticalBoron() {
@@ -1057,7 +1130,22 @@
       const xCm = (pos.i - CENTER_IDX) * DX_CM;
       const yCm = (CENTER_IDX - pos.j) * DX_CM;
       const mt = coreState.result.matType[idx];
-      const label = mt === 2 ? "RODDED FUEL" : mt === 1 ? "UO₂ FUEL" : coreState.reflMode === "water" ? "H₂O REFLECTOR" : "VACUUM";
+      const label =
+        mt === 2
+          ? currentLang === "zh"
+            ? "插棒燃料"
+            : "RODDED FUEL"
+          : mt === 1
+          ? currentLang === "zh"
+            ? "UO₂ 燃料"
+            : "UO₂ FUEL"
+          : coreState.reflMode === "water"
+          ? currentLang === "zh"
+            ? "轻水反射层"
+            : "H₂O REFLECTOR"
+          : currentLang === "zh"
+          ? "真空边界"
+          : "VACUUM";
       out.textContent = `(${xCm >= 0 ? "+" : ""}${xCm}, ${yCm >= 0 ? "+" : ""}${yCm}) cm · ${label} · φ₁=${coreState.result.phi1[idx].toFixed(3)} · φ₂=${coreState.result.phi2[idx].toFixed(3)} · P=${coreState.result.power[idx].toFixed(2)}`;
     });
   }
@@ -1208,27 +1296,31 @@
     const badge = document.getElementById("pk-status-badge");
     if (!badge) return;
     if (rhoDol >= 0.99) {
-      badge.textContent = "PROMPT CRITICAL";
+      badge.textContent = currentLang === "zh" ? "瞬发临界警告" : "PROMPT CRITICAL";
       badge.style.background = "var(--crimson-soft)";
       badge.style.color = "var(--crimson)";
       badge.style.borderColor = "var(--crimson-border)";
     } else if (rhoDol <= -2.0) {
-      badge.textContent = `SCRAM · ${pkState.n.toFixed(3)}×`;
+      badge.textContent =
+        currentLang === "zh" ? `紧急停堆 · ${pkState.n.toFixed(3)}×` : `SCRAM · ${pkState.n.toFixed(3)}×`;
       badge.style.background = "var(--crimson-soft)";
       badge.style.color = "var(--crimson)";
       badge.style.borderColor = "var(--crimson-border)";
     } else if (Math.abs(rhoPcm) < 3) {
-      badge.textContent = `STEADY · ${pkState.n.toFixed(3)}×`;
+      badge.textContent =
+        currentLang === "zh" ? `稳态临界 · ${pkState.n.toFixed(3)}×` : `STEADY · ${pkState.n.toFixed(3)}×`;
       badge.style.background = "var(--pine-soft)";
       badge.style.color = "var(--pine)";
       badge.style.borderColor = "var(--pine-border)";
     } else if (rhoPcm > 0) {
-      badge.textContent = `RISING · ${pkState.n.toFixed(3)}×`;
+      badge.textContent =
+        currentLang === "zh" ? `功率上升 · ${pkState.n.toFixed(3)}×` : `RISING · ${pkState.n.toFixed(3)}×`;
       badge.style.background = "var(--terracotta-soft)";
       badge.style.color = "var(--terracotta)";
       badge.style.borderColor = "var(--terracotta-border)";
     } else {
-      badge.textContent = `DECAYING · ${pkState.n.toFixed(3)}×`;
+      badge.textContent =
+        currentLang === "zh" ? `功率衰减 · ${pkState.n.toFixed(3)}×` : `DECAYING · ${pkState.n.toFixed(3)}×`;
       badge.style.background = "var(--accent-soft)";
       badge.style.color = "var(--accent)";
       badge.style.borderColor = "var(--accent-border)";
@@ -1472,7 +1564,11 @@
     document.getElementById("xe-kpi-peak").textContent = `${Math.round(data.peakWorth).toLocaleString()} pcm`;
     document.getElementById("xe-kpi-tpeak").textContent = `${data.peakTimeH.toFixed(2)} h`;
     document.getElementById("xe-kpi-dead").textContent =
-      data.deadDur > 0.05 ? `${data.deadDur.toFixed(1)} h (${data.deadStart.toFixed(1)}–${data.deadEnd.toFixed(1)}h)` : "0.0 h (None)";
+      data.deadDur > 0.05
+        ? `${data.deadDur.toFixed(1)} h (${data.deadStart.toFixed(1)}–${data.deadEnd.toFixed(1)}h)`
+        : currentLang === "zh"
+        ? "0.0 h（无死锁）"
+        : "0.0 h (None)";
 
     const badge = document.getElementById("xe-lockout-badge");
     if (badge) {
@@ -1563,9 +1659,15 @@
     ctx.restore();
 
     ctx.fillStyle = pt.crimson;
-    ctx.font = "600 10px 'JetBrains Mono', monospace";
+    ctx.font = "600 10px 'JetBrains Mono', 'Inter', sans-serif";
     ctx.textAlign = "right";
-    ctx.fillText(`Excess Margin = ${xeState.excessPcm.toLocaleString()} pcm`, ml + pw - 5, yEx - 5);
+    ctx.fillText(
+      currentLang === "zh"
+        ? `后备反应性裕度 = ${xeState.excessPcm.toLocaleString()} pcm`
+        : `Excess Margin = ${xeState.excessPcm.toLocaleString()} pcm`,
+      ml + pw - 5,
+      yEx - 5
+    );
 
     // Normalized I-135 dashed curve (scaled for phase comparison)
     const maxI = Math.max(...data.iodines, 1e-9);
@@ -1607,11 +1709,13 @@
 
     if (data.peakTimeH > 0.2) {
       ctx.fillStyle = pt.ink;
-      ctx.font = "600 9.5px 'JetBrains Mono', monospace";
+      ctx.font = "600 9.5px 'JetBrains Mono', 'Inter', sans-serif";
       const labelRight = px < ml + pw * 0.68;
       ctx.textAlign = labelRight ? "left" : "right";
       ctx.fillText(
-        `Peak ${Math.round(data.peakWorth).toLocaleString()} pcm @ ${data.peakTimeH.toFixed(1)}h`,
+        currentLang === "zh"
+          ? `峰值 ${Math.round(data.peakWorth).toLocaleString()} pcm @ ${data.peakTimeH.toFixed(1)}h`
+          : `Peak ${Math.round(data.peakWorth).toLocaleString()} pcm @ ${data.peakTimeH.toFixed(1)}h`,
         labelRight ? px + 8 : px - 8,
         Math.max(mt + 13, py - 6)
       );
@@ -1619,11 +1723,11 @@
 
     // Compact legend in top-right corner
     ctx.textAlign = "right";
-    ctx.font = "500 9.5px 'JetBrains Mono', monospace";
+    ctx.font = "500 9.5px 'JetBrains Mono', 'Inter', sans-serif";
     ctx.fillStyle = pt.prussian;
-    ctx.fillText("— ¹³⁵Xe worth", ml + pw - 6, mt + 13);
+    ctx.fillText(currentLang === "zh" ? "— ¹³⁵Xe 中毒价值" : "— ¹³⁵Xe worth", ml + pw - 6, mt + 13);
     ctx.fillStyle = pt.terracotta;
-    ctx.fillText("-- ¹³⁵I (scaled)", ml + pw - 6, mt + 25);
+    ctx.fillText(currentLang === "zh" ? "-- ¹³⁵I 浓度（归一化）" : "-- ¹³⁵I (scaled)", ml + pw - 6, mt + 25);
 
     // Crisp archival plot box & axes
     ctx.strokeStyle = pt.border;
@@ -1738,7 +1842,9 @@
           ch.titleEn.toLowerCase().includes(q) ||
           ch.titleZh.toLowerCase().includes(q) ||
           ch.tier.toLowerCase().includes(q) ||
-          ch.markdown.toLowerCase().includes(q)
+          (ch.tierZh && ch.tierZh.toLowerCase().includes(q)) ||
+          ch.markdown.toLowerCase().includes(q) ||
+          (ch.markdownZh && ch.markdownZh.toLowerCase().includes(q))
         );
       });
 
@@ -1748,18 +1854,27 @@
     listEl.innerHTML = "";
     let lastTier = "";
     for (const { ch, idx } of filtered) {
-      if (ch.tier !== lastTier) {
+      const tierLabel = currentLang === "zh" ? ch.tierZh || ch.tier : ch.tier;
+      if (tierLabel !== lastTier) {
         const th = document.createElement("div");
         th.className = "tier-heading";
-        th.textContent = ch.tier;
+        th.textContent = tierLabel;
         listEl.appendChild(th);
-        lastTier = ch.tier;
+        lastTier = tierLabel;
       }
       const btn = document.createElement("button");
       btn.className = `chapter-item${idx === activeChapterIdx ? " active" : ""}`;
       btn.innerHTML = `<span class="ch-num">${ch.num}</span><span class="ch-title">${currentLang === "zh" ? ch.titleZh : ch.titleEn}</span>`;
       btn.addEventListener("click", () => selectChapter(idx));
       listEl.appendChild(btn);
+    }
+
+    if (window.renderMathInElement) {
+      window.renderMathInElement(listEl, {
+        delimiters: [{ left: "$", right: "$", display: false }],
+        throwOnError: false,
+        strict: false,
+      });
     }
   }
 
@@ -1768,10 +1883,12 @@
     if (!data || !data.chapters[idx]) return;
     activeChapterIdx = idx;
     const ch = data.chapters[idx];
-    document.getElementById("reader-tier").textContent = ch.tier;
+    document.getElementById("reader-tier").textContent =
+      currentLang === "zh" ? ch.tierZh || ch.tier : ch.tier;
     document.getElementById("reader-num").textContent =
       currentLang === "zh" ? `第 ${ch.num} 章 / 共 18 章` : `Chapter ${ch.num} / 18`;
-    renderMarkdownWithMath(document.getElementById("chapter-content"), ch.markdown);
+    const mdBody = currentLang === "zh" && ch.markdownZh ? ch.markdownZh : ch.markdown;
+    renderMarkdownWithMath(document.getElementById("chapter-content"), mdBody);
     renderChapterSidebar(document.getElementById("atlas-search").value);
     if (shouldScroll && currentTab === "atlas") {
       document.getElementById("panel-atlas").scrollIntoView({ behavior: "smooth", block: "start" });
@@ -1804,18 +1921,29 @@
     if (!data) return;
 
     if (currentRefView === "cheatsheet") {
-      renderMarkdownWithMath(el, data.cheatsheet);
+      const md = currentLang === "zh" && data.cheatsheetZh ? data.cheatsheetZh : data.cheatsheet;
+      renderMarkdownWithMath(el, md);
     } else if (currentRefView === "glossary") {
-      renderMarkdownWithMath(el, data.glossary);
+      const md = currentLang === "zh" && data.glossaryZh ? data.glossaryZh : data.glossary;
+      renderMarkdownWithMath(el, md);
     } else {
-      const captions = [
-        "01 · Bethe-Weizsäcker SEMF Binding Energy per Nucleon",
+      const captionsEn = [
+        "01 · Bethe–Weizsäcker SEMF Binding Energy per Nucleon",
         "02 · Secular vs. Transient Radioactive Decay Equilibrium",
         "03 · 1D Two-Group Reflected PWR Fast & Thermal Flux Profile",
         "04 · Six-Group Inhour Dispersion & Point Kinetics Transients",
         "05 · Xe-135 Shutdown Poisoning & Reactor Dead-Time Curves",
         "06 · 18-Chapter Reactor Physics Curriculum Dependency Map",
       ];
+      const captionsZh = [
+        "图 01 · Bethe–Weizsäcker 液滴公式与 AME2020 核比结合能曲线",
+        "图 02 · 长期平衡与暂时放射性衰变平衡演化曲线",
+        "图 03 · 一维两群带轻水反射层压水堆快/热中子通量分布",
+        "图 04 · 六组缓发中子倒时数色散关系与点堆动力学瞬态",
+        "图 05 · 氙-135 停堆碘坑中毒瞬态与反应堆死时间窗口",
+        "图 06 · 18 章核反应堆物理课程知识依赖图谱",
+      ];
+      const captions = currentLang === "zh" ? captionsZh : captionsEn;
       el.innerHTML = `<div class="gallery-grid">${data.figures
         .map(
           (src, idx) =>
@@ -1864,6 +1992,7 @@
     try { localStorage.setItem("rpa_lang", currentLang); } catch {}
     document.documentElement.dataset.lang = currentLang;
     document.documentElement.lang = currentLang === "zh" ? "zh-CN" : "en";
+    document.title = dict.pageTitle;
     document.querySelectorAll("[data-i18n]").forEach((el) => {
       const key = el.dataset.i18n;
       if (dict[key]) el.textContent = dict[key];
@@ -1872,12 +2001,31 @@
       const key = el.dataset.i18nPlaceholder;
       if (dict[key]) el.setAttribute("placeholder", dict[key]);
     });
-    document.getElementById("btn-lang").textContent = currentLang === "en" ? "中文" : "EN";
+    const portalLink = document.getElementById("portal-back-link");
+    if (portalLink) {
+      portalLink.href = `https://zephyr-zzf27.github.io/?lang=${currentLang}`;
+      portalLink.title = dict.portalBackTitle;
+    }
+    const langBtn = document.getElementById("btn-lang");
+    if (langBtn) {
+      langBtn.textContent = currentLang === "en" ? "中文" : "EN";
+      langBtn.title = dict.langTitle;
+    }
+    const themeBtn = document.getElementById("btn-theme");
+    if (themeBtn) {
+      themeBtn.textContent = currentTheme === "dark" ? dict.themeLight : dict.themeDark;
+      themeBtn.title = dict.themeTitle;
+    }
     const pauseBtn = document.getElementById("btn-pk-pause");
-    pauseBtn.textContent = pkState.running ? dict.btnPause : dict.btnPaused;
+    if (pauseBtn) {
+      pauseBtn.textContent = pkState.running ? dict.btnPause : dict.btnPaused;
+    }
     if (coreState.result) runCoreSolveAndRender();
+    updatePkReadouts();
+    drawPkCanvas();
     renderXenonLab();
     selectChapter(activeChapterIdx, false);
+    renderRefView();
   }
 
   function switchTab(tabId) {
@@ -1920,11 +2068,13 @@
 
     const themeBtn = document.getElementById("btn-theme");
     if (themeBtn) {
-      themeBtn.textContent = currentTheme === "dark" ? "☀ Light" : "☾ Dark";
+      const dict = I18N[currentLang];
+      themeBtn.textContent = currentTheme === "dark" ? dict.themeLight : dict.themeDark;
       themeBtn.addEventListener("click", (ev) => {
         currentTheme = currentTheme === "dark" ? "light" : "dark";
         document.documentElement.dataset.theme = currentTheme;
-        ev.currentTarget.textContent = currentTheme === "dark" ? "☀ Light" : "☾ Dark";
+        const d = I18N[currentLang];
+        ev.currentTarget.textContent = currentTheme === "dark" ? d.themeLight : d.themeDark;
         updateCoreColorbar();
         drawCoreHeatmap();
         drawCoreSlice();

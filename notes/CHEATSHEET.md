@@ -16,7 +16,7 @@
 | Thermal reference ($293.6\text{ K}$) | $E_0,\; v_0$ | $0.0253\text{ eV},\; 2200\text{ m/s}$ |
 | Recoverable $^{235}\text{U}$ fission energy | $E_{\text{rec}}$ | $\approx 200\text{ MeV} = 3.204 \times 10^{-11}\text{ J}$ |
 | Fissions per Watt-second | $1\text{ W}$ | $3.121 \times 10^{10}\text{ fissions/s}$ ($\sim 1.05\text{ g }{}^{235}\text{U/MWd}$) |
-| Reactivity units | $1\text{ pcm},\; 1\,\$$ | $10^{-5}\,\Delta k/k,\quad \beta_{\text{eff}} \approx 650\text{ pcm}\;({}^{235}\text{U})$ |
+| Reactivity units | $1\text{ pcm},\; 1\,\text{\$}$ | $10^{-5}\,\Delta k/k,\quad \beta_{\text{eff}} \approx 650\text{ pcm}\;({}^{235}\text{U})$ |
 
 ---
 

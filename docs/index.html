@@ -15,7 +15,7 @@
   <!-- Compact Archival Navigation Bar -->
   <header class="topbar">
     <div class="topbar-left">
-      <a class="portal-link" href="https://zephyr-zzf27.github.io/" title="Back to Zephyr-zzf27 Portal">
+      <a class="portal-link" href="https://zephyr-zzf27.github.io/" id="portal-back-link" title="Back to Zephyr-zzf27 Portal">
         <span class="portal-arrow">&larr;</span>
         <span data-i18n="portalLink">Zephyr-zzf27</span>
       </a>
@@ -85,7 +85,7 @@
           <div class="card">
             <div class="card-head">
               <h2 data-i18n="coreParamsTitle">Core Parameters</h2>
-              <span class="pill-tag">PWR 2G</span>
+              <span class="pill-tag" data-i18n="pillPwr2g">PWR 2G</span>
             </div>
 
             <div class="control-group">
@@ -118,9 +118,9 @@
               <div class="control-row">
                 <label data-i18n="lblField">Field</label>
                 <div class="seg-group">
-                  <button class="seg-btn active" data-field="phi2" id="btn-field-phi2">φ₂ Thermal</button>
-                  <button class="seg-btn" data-field="phi1" id="btn-field-phi1">φ₁ Fast</button>
-                  <button class="seg-btn" data-field="power" id="btn-field-power">Power</button>
+                  <button class="seg-btn active" data-field="phi2" id="btn-field-phi2" data-i18n="fieldPhi2">φ₂ Thermal</button>
+                  <button class="seg-btn" data-field="phi1" id="btn-field-phi1" data-i18n="fieldPhi1">φ₁ Fast</button>
+                  <button class="seg-btn" data-field="power" id="btn-field-power" data-i18n="fieldPower">Power</button>
                 </div>
               </div>
             </div>
@@ -132,16 +132,16 @@
             </div>
             <div class="rod-grid">
               <button class="rod-btn" data-bank="A" id="btn-bank-A">
-                <span class="rod-indicator"></span> Bank A <small>(×1)</small>
+                <span class="rod-indicator"></span> <span data-i18n="bankA">Bank A</span> <small>(×1)</small>
               </button>
               <button class="rod-btn" data-bank="B" id="btn-bank-B">
-                <span class="rod-indicator"></span> Bank B <small>(×4)</small>
+                <span class="rod-indicator"></span> <span data-i18n="bankB">Bank B</span> <small>(×4)</small>
               </button>
               <button class="rod-btn" data-bank="C" id="btn-bank-C">
-                <span class="rod-indicator"></span> Bank C <small>(×4)</small>
+                <span class="rod-indicator"></span> <span data-i18n="bankC">Bank C</span> <small>(×4)</small>
               </button>
               <button class="rod-btn" data-bank="D" id="btn-bank-D">
-                <span class="rod-indicator"></span> Bank D <small>(×4)</small>
+                <span class="rod-indicator"></span> <span data-i18n="bankD">Bank D</span> <small>(×4)</small>
               </button>
             </div>
 
@@ -175,7 +175,7 @@
             </div>
             <div class="canvas-stage heatmap-stage">
               <canvas id="canvas-core-2d"></canvas>
-              <div class="hover-readout mono" id="core-hover-info">Hover over grid for cell coordinates and flux</div>
+              <div class="hover-readout mono" id="core-hover-info" data-i18n="hoverHint">Hover over grid for cell coordinates and flux</div>
             </div>
           </div>
 
@@ -186,9 +186,9 @@
                 <div class="card-sub mono" data-i18n="sliceSub">Normalized φ₁(x), φ₂(x), and fission power across core–reflector interface</div>
               </div>
               <div class="inline-legend">
-                <span class="leg-item"><i class="swatch terracotta"></i> φ₁ Fast</span>
-                <span class="leg-item"><i class="swatch prussian"></i> φ₂ Thermal</span>
-                <span class="leg-item"><i class="swatch pine"></i> Power</span>
+                <span class="leg-item"><i class="swatch terracotta"></i> <span data-i18n="legPhi1">φ₁ Fast</span></span>
+                <span class="leg-item"><i class="swatch prussian"></i> <span data-i18n="legPhi2">φ₂ Thermal</span></span>
+                <span class="leg-item"><i class="swatch pine"></i> <span data-i18n="legPower">Power</span></span>
               </div>
             </div>
             <div class="canvas-stage slice-stage">
@@ -348,7 +348,7 @@
         <article class="atlas-reader card">
           <div class="reader-toolbar">
             <div class="reader-meta">
-              <span class="pill-tag" id="reader-tier">TIER I</span>
+              <span class="pill-tag" id="reader-tier">I · Microscopic Foundations</span>
               <span class="mono" id="reader-num">Chapter 01 / 18</span>
             </div>
             <div class="reader-nav-btns">
@@ -380,7 +380,7 @@
         <div class="card">
           <div class="card-head">
             <h2 data-i18n="calcTitle">Unit &amp; State Converter</h2>
-            <span class="pill-tag">SI / CGS</span>
+            <span class="pill-tag" data-i18n="pillUnits">SI / CGS</span>
           </div>
           <div class="calc-grid">
             <div class="calc-box">
@@ -404,24 +404,24 @@
         <div class="card">
           <div class="card-head">
             <h2 data-i18n="textbookTitle">Primary Textbook Crosswalk</h2>
-            <span class="pill-tag">5 References</span>
+            <span class="pill-tag" data-i18n="pillRefs">5 References</span>
           </div>
           <div class="crosswalk-list">
             <div class="cw-item">
               <strong>谢仲生</strong> · 《核反应堆物理分析》（第 4 版，西安交通大学出版社）
-              <span>Ch. 01–16 · Core Chinese Curriculum</span>
+              <span data-i18n="cw1">Ch. 01–16 · Core Chinese Curriculum</span>
             </div>
             <div class="cw-item">
               <strong>Lamarsh &amp; Baratta</strong> · <em>Introduction to Nuclear Engineering</em> (4th Ed.)
-              <span>Ch. 01–08, 10–12, 14, 17</span>
+              <span data-i18n="cw2">Ch. 01–08, 10–12, 14, 17</span>
             </div>
             <div class="cw-item">
               <strong>Duderstadt &amp; Hamilton</strong> · <em>Nuclear Reactor Analysis</em> (1976)
-              <span>Ch. 03–16 · Diffusion, Transport, Perturbation, Burnup</span>
+              <span data-i18n="cw3">Ch. 03–16 · Diffusion, Transport, Perturbation, Burnup</span>
             </div>
             <div class="cw-item">
               <strong>W. M. Stacey</strong> · <em>Nuclear Reactor Physics</em> (3rd Ed.) &amp; <strong>G. R. Keepin</strong> (1965)
-              <span>Ch. 09–18 · Multi-Group, Delayed Neutrons, Fuel Cycle &amp; Gen-IV</span>
+              <span data-i18n="cw4">Ch. 09–18 · Multi-Group, Delayed Neutrons, Fuel Cycle &amp; Gen-IV</span>
             </div>
           </div>
         </div>
@@ -440,8 +440,8 @@
   </main>
 
   <footer class="site-footer">
-    <span>© 2026 <strong>Zefeng Zhang (张泽峰 · Zephyr-zzf27)</strong> · College of Nuclear Science &amp; Technology, Harbin Engineering University</span>
-    <span>Offline KaTeX &amp; Marked · MIT License</span>
+    <span>© 2026 <strong data-i18n="footerName">Zefeng Zhang (张泽峰 · Zephyr-zzf27)</strong> · <span data-i18n="footerAffil">College of Nuclear Science &amp; Technology, Harbin Engineering University</span></span>
+    <span data-i18n="footerTech">Offline KaTeX &amp; Marked · MIT License</span>
   </footer>
 
   <script src="vendor/katex.min.js"></script>
